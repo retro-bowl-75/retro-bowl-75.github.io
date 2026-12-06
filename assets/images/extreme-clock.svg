@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Retro Bowl Extreme difficulty 4th quarter scoreboard showing 8 seconds left and championship trophy">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#050a14"/>
+      <stop offset="100%" stop-color="#0f1f38"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky)"/>
+
+  <!-- Stadium Floodlight beams -->
+  <polygon points="100,40 20,450 280,450" fill="#38bdf8" opacity="0.06"/>
+  <polygon points="700,40 520,450 780,450" fill="#fbbf24" opacity="0.06"/>
+
+  <!-- Floodlight towers -->
+  <rect x="82" y="28" width="44" height="20" rx="3" fill="#e2e8f0"/>
+  <rect x="674" y="28" width="44" height="20" rx="3" fill="#e2e8f0"/>
+
+  <!-- Pixel Confetti -->
+  <g opacity="0.85">
+    <rect x="60" y="90" width="8" height="8" fill="#fbbf24"/>
+    <rect x="140" y="65" width="8" height="8" fill="#22c55e"/>
+    <rect x="210" y="110" width="8" height="8" fill="#ef4444"/>
+    <rect x="630" y="82" width="8" height="8" fill="#38bdf8"/>
+    <rect x="720" y="105" width="8" height="8" fill="#fbbf24"/>
+    <rect x="570" y="60" width="8" height="8" fill="#22c55e"/>
+    <rect x="750" y="170" width="8" height="8" fill="#ef4444"/>
+    <rect x="44" y="180" width="8" height="8" fill="#38bdf8"/>
+  </g>
+
+  <!-- Main Retro LED Scoreboard -->
+  <rect x="70" y="72" width="660" height="270" rx="14" fill="#09111e" stroke="#fbbf24" stroke-width="4"/>
+  <rect x="86" y="88" width="628" height="238" rx="8" fill="#050911" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Scoreboard Header -->
+  <text x="400" y="122" fill="#22c55e" font-family="monospace" font-weight="900" font-size="18" text-anchor="middle" letter-spacing="3">EXTREME DIFFICULTY // RETRO BOWL FINALS</text>
+  <line x1="110" y1="136" x2="690" y2="136" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- HOME Score -->
+  <rect x="112" y="154" width="160" height="106" rx="8" fill="#0f1c30" stroke="#22c55e" stroke-width="2"/>
+  <text x="192" y="182" fill="#94a3b8" font-family="monospace" font-weight="900" font-size="16" text-anchor="middle">YOU</text>
+  <text x="192" y="242" fill="#4ade80" font-family="monospace" font-weight="900" font-size="54" text-anchor="middle">28</text>
+
+  <!-- CLOCK Center -->
+  <rect x="296" y="154" width="208" height="106" rx="8" fill="#160f08" stroke="#f59e0b" stroke-width="2"/>
+  <text x="400" y="182" fill="#fbbf24" font-family="monospace" font-weight="900" font-size="16" text-anchor="middle">Q4  •  BALL ON 4</text>
+  <text x="400" y="242" fill="#fbbf24" font-family="monospace" font-weight="900" font-size="52" text-anchor="middle">0:04</text>
+
+  <!-- AWAY Score -->
+  <rect x="528" y="154" width="160" height="106" rx="8" fill="#0f1c30" stroke="#ef4444" stroke-width="2"/>
+  <text x="608" y="182" fill="#94a3b8" font-family="monospace" font-weight="900" font-size="16" text-anchor="middle">CPU 5★</text>
+  <text x="608" y="242" fill="#f87171" font-family="monospace" font-weight="900" font-size="54" text-anchor="middle">24</text>
+
+  <!-- Bottom ticker inside scoreboard -->
+  <rect x="112" y="276" width="576" height="34" rx="6" fill="#0f1a2b"/>
+  <text x="400" y="298" fill="#e2e8f0" font-family="monospace" font-weight="700" font-size="14" text-anchor="middle">RULE #1: NEVER GIVE EXTREME CPU THE BALL WITH 0:30 LEFT</text>
+
+  <!-- Turf strip at bottom -->
+  <rect x="0" y="384" width="800" height="66" fill="#166534"/>
+  <rect x="0" y="384" width="800" height="6" fill="#f8fafc"/>
+  <text x="400" y="424" fill="#dcfce7" font-family="monospace" font-weight="900" font-size="15" text-anchor="middle" letter-spacing="2">DIVE BEFORE CONTACT • BURN CLOCK • GO FOR 2</text>
+</svg>

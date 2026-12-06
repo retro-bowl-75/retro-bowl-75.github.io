@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Retro Bowl passing mechanics diagram showing quarterback dotted pass arc to wide receiver and tight end seam route">
+  <defs>
+    <pattern id="turf" width="100" height="450" patternUnits="userSpaceOnUse">
+      <rect width="50" height="450" fill="#186a32"/>
+      <rect x="50" width="50" height="450" fill="#1d7c3b"/>
+    </pattern>
+  </defs>
+  <!-- Field background -->
+  <rect width="800" height="450" fill="url(#turf)"/>
+  <!-- Sidelines -->
+  <rect x="0" y="0" width="800" height="24" fill="#0f2918"/>
+  <rect x="0" y="426" width="800" height="24" fill="#0f2918"/>
+  <rect x="0" y="24" width="800" height="6" fill="#f8fafc"/>
+  <rect x="0" y="420" width="800" height="6" fill="#f8fafc"/>
+  <!-- End zone on right -->
+  <rect x="700" y="30" width="100" height="390" fill="#14532d"/>
+  <rect x="696" y="30" width="8" height="390" fill="#fbbf24"/>
+  <!-- Yard lines -->
+  <g fill="#f8fafc" opacity="0.85">
+    <rect x="100" y="30" width="4" height="390"/>
+    <rect x="200" y="30" width="4" height="390"/>
+    <rect x="300" y="30" width="4" height="390"/>
+    <rect x="400" y="30" width="4" height="390"/>
+    <rect x="500" y="30" width="4" height="390"/>
+    <rect x="600" y="30" width="4" height="390"/>
+  </g>
+  <!-- Hash marks -->
+  <g fill="#f8fafc" opacity="0.55">
+    <rect x="125" y="160" width="6" height="4"/><rect x="150" y="160" width="6" height="4"/><rect x="175" y="160" width="6" height="4"/>
+    <rect x="225" y="160" width="6" height="4"/><rect x="250" y="160" width="6" height="4"/><rect x="275" y="160" width="6" height="4"/>
+    <rect x="325" y="160" width="6" height="4"/><rect x="350" y="160" width="6" height="4"/><rect x="375" y="160" width="6" height="4"/>
+    <rect x="425" y="160" width="6" height="4"/><rect x="450" y="160" width="6" height="4"/><rect x="475" y="160" width="6" height="4"/>
+    <rect x="525" y="160" width="6" height="4"/><rect x="550" y="160" width="6" height="4"/><rect x="575" y="160" width="6" height="4"/>
+    <rect x="125" y="286" width="6" height="4"/><rect x="150" y="286" width="6" height="4"/><rect x="175" y="286" width="6" height="4"/>
+    <rect x="225" y="286" width="6" height="4"/><rect x="250" y="286" width="6" height="4"/><rect x="275" y="286" width="6" height="4"/>
+    <rect x="325" y="286" width="6" height="4"/><rect x="350" y="286" width="6" height="4"/><rect x="375" y="286" width="6" height="4"/>
+    <rect x="425" y="286" width="6" height="4"/><rect x="450" y="286" width="6" height="4"/><rect x="475" y="286" width="6" height="4"/>
+    <rect x="525" y="286" width="6" height="4"/><rect x="550" y="286" width="6" height="4"/><rect x="575" y="286" width="6" height="4"/>
+  </g>
+  <!-- Yard numbers -->
+  <g fill="#f8fafc" opacity="0.5" font-family="monospace" font-weight="900" font-size="24" text-anchor="middle">
+    <text x="200" y="68">30</text>
+    <text x="300" y="68">40</text>
+    <text x="400" y="68">50</text>
+    <text x="500" y="68">40</text>
+    <text x="600" y="68">30</text>
+    <text x="200" y="400">30</text>
+    <text x="300" y="400">40</text>
+    <text x="400" y="400">50</text>
+    <text x="500" y="400">40</text>
+    <text x="600" y="400">30</text>
+  </g>
+  <!-- Line of Scrimmage (blue) & First Down (yellow) -->
+  <rect x="240" y="30" width="4" height="390" fill="#38bdf8" opacity="0.8"/>
+  <rect x="440" y="30" width="4" height="390" fill="#facc15" opacity="0.9"/>
+
+  <!-- Route preview lines -->
+  <path d="M 244 96 L 450 96 L 590 135" fill="none" stroke="#fde047" stroke-width="4" stroke-dasharray="10 8" opacity="0.9"/>
+  <path d="M 244 218 L 480 218 L 575 182" fill="none" stroke="#4ade80" stroke-width="4" stroke-dasharray="10 8" opacity="0.9"/>
+  <path d="M 244 352 L 420 352 L 510 315" fill="none" stroke="#fde047" stroke-width="3" stroke-dasharray="8 8" opacity="0.55"/>
+
+  <!-- Classic Retro Bowl White Dotted Aiming Arc (QB to WR) -->
+  <g fill="#ffffff">
+    <rect x="196" y="210" width="8" height="8"/>
+    <rect x="228" y="192" width="8" height="8"/>
+    <rect x="262" y="176" width="8" height="8"/>
+    <rect x="298" y="162" width="8" height="8"/>
+    <rect x="336" y="150" width="8" height="8"/>
+    <rect x="374" y="141" width="8" height="8"/>
+    <rect x="414" y="135" width="8" height="8"/>
+    <rect x="454" y="132" width="8" height="8"/>
+    <rect x="494" y="131" width="8" height="8"/>
+    <rect x="534" y="134" width="8" height="8"/>
+    <rect x="570" y="138" width="10" height="10" fill="#fbbf24"/>
+  </g>
+
+  <!-- Football in mid-air -->
+  <g transform="translate(362, 134)">
+    <rect x="0" y="4" width="22" height="12" rx="6" fill="#92400e" stroke="#451a03" stroke-width="2"/>
+    <rect x="7" y="8" width="8" height="3" fill="#ffffff"/>
+  </g>
+
+  <!-- Pixel QB (Red/White/Gold) -->
+  <g transform="translate(154, 204)">
+    <rect x="6" y="26" width="20" height="8" fill="#000" opacity="0.35"/>
+    <rect x="8" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="18" y="2" width="6" height="6" fill="#f8fafc"/>
+    <rect x="6" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="12" y="12" width="8" height="8" fill="#ffffff"/>
+    <rect x="8" y="24" width="6" height="8" fill="#f8fafc"/>
+    <rect x="18" y="24" width="6" height="8" fill="#f8fafc"/>
+  </g>
+
+  <!-- Offensive Linemen (Red) -->
+  <g transform="translate(226, 178)">
+    <rect x="6" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="4" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="6" y="24" width="16" height="6" fill="#f8fafc"/>
+  </g>
+  <g transform="translate(226, 222)">
+    <rect x="6" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="4" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="6" y="24" width="16" height="6" fill="#f8fafc"/>
+  </g>
+  <g transform="translate(226, 266)">
+    <rect x="6" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="4" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="6" y="24" width="16" height="6" fill="#f8fafc"/>
+  </g>
+
+  <!-- Wide Receiver streaking open (Top) -->
+  <g transform="translate(520, 108)">
+    <rect x="4" y="28" width="22" height="8" fill="#000" opacity="0.35"/>
+    <rect x="8" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="18" y="2" width="6" height="6" fill="#ffffff"/>
+    <rect x="6" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="8" y="24" width="6" height="8" fill="#ffffff"/>
+    <rect x="18" y="24" width="6" height="8" fill="#ffffff"/>
+    <!-- Star indicator -->
+    <polygon points="16,-16 18,-10 24,-10 19,-6 21,0 16,-4 11,0 13,-6 8,-10 14,-10" fill="#fbbf24"/>
+  </g>
+
+  <!-- Tight End wide open on seam -->
+  <g transform="translate(462, 198)">
+    <rect x="4" y="28" width="22" height="8" fill="#000" opacity="0.35"/>
+    <rect x="8" y="0" width="16" height="10" fill="#f59e0b"/>
+    <rect x="6" y="10" width="20" height="14" fill="#dc2626"/>
+    <rect x="8" y="24" width="16" height="8" fill="#ffffff"/>
+    <polygon points="16,-16 18,-10 24,-10 19,-6 21,0 16,-4 11,0 13,-6 8,-10 14,-10" fill="#4ade80"/>
+  </g>
+
+  <!-- Defenders (Blue/Silver) -->
+  <g transform="translate(260, 184)">
+    <rect x="6" y="0" width="16" height="10" fill="#cbd5e1"/>
+    <rect x="4" y="10" width="20" height="14" fill="#2563eb"/>
+    <rect x="6" y="24" width="16" height="6" fill="#0f172a"/>
+  </g>
+  <g transform="translate(260, 246)">
+    <rect x="6" y="0" width="16" height="10" fill="#cbd5e1"/>
+    <rect x="4" y="10" width="20" height="14" fill="#2563eb"/>
+    <rect x="6" y="24" width="16" height="6" fill="#0f172a"/>
+  </g>
+  <!-- Trailing Cornerback -->
+  <g transform="translate(476, 80)">
+    <rect x="6" y="0" width="16" height="10" fill="#cbd5e1"/>
+    <rect x="4" y="10" width="20" height="14" fill="#2563eb"/>
+    <rect x="6" y="24" width="16" height="6" fill="#0f172a"/>
+  </g>
+  <!-- Deep Safety -->
+  <g transform="translate(598, 174)">
+    <rect x="6" y="0" width="16" height="10" fill="#cbd5e1"/>
+    <rect x="4" y="10" width="20" height="14" fill="#2563eb"/>
+    <rect x="6" y="24" width="16" height="6" fill="#0f172a"/>
+  </g>
+
+  <!-- Arcade HUD corner tag -->
+  <rect x="20" y="38" width="224" height="32" rx="4" fill="#070d17" stroke="#fbbf24" stroke-width="2"/>
+  <text x="34" y="59" fill="#fbbf24" font-family="monospace" font-weight="900" font-size="14">BACK-SHOULDER FADE</text>
+</svg>
